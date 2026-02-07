@@ -1,0 +1,359 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Contact Saffron & Spice - Get in touch for reservations, catering inquiries, or feedback. We'd love to hear from you!">
+    <title>Contact Us | Saffron & Spice</title>
+
+    <link rel="icon" type="image/svg+xml"
+        href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🍽️</text></svg>">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Poppins:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+    <!-- Loader -->
+    <div class="loader">
+        <div class="loader-content">
+            <div class="loader-spinner"></div>
+            <p class="loader-text">Saffron & Spice</p>
+        </div>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="navbar scrolled">
+        <div class="container">
+            <a href="index.html" class="nav-logo">
+                <span style="font-size: 2rem;">🍽️</span>
+                <h2>Saffron & Spice</h2>
+            </a>
+
+            <ul class="nav-menu">
+                <li><a href="index.html" class="nav-link">Home</a></li>
+                <li><a href="about.html" class="nav-link">About</a></li>
+                <li><a href="menu.html" class="nav-link">Menu</a></li>
+                <li><a href="index.html#chefs" class="nav-link">Chefs</a></li>
+                <li><a href="gallery.html" class="nav-link">Gallery</a></li>
+                <li><a href="contact.html" class="nav-link active">Contact</a></li>
+            </ul>
+
+            <div class="nav-actions">
+                <div class="theme-toggle" title="Toggle Dark/Light Mode"></div>
+                <a href="booking.html" class="btn btn-primary">Book a Table</a>
+                <button class="nav-toggle" aria-label="Toggle Menu">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <section class="page-header">
+        <div class="page-header-content">
+            <h1 class="animate-on-scroll">Contact <span class="text-gradient">Us</span></h1>
+            <div class="breadcrumb animate-on-scroll">
+                <a href="index.html">Home</a>
+                <span>›</span>
+                <span>Contact</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="section">
+        <div class="container">
+            <div class="contact-content">
+                <!-- Contact Info -->
+                <div class="contact-info animate-on-scroll">
+                    <span class="section-badge">Get In Touch</span>
+                    <h2 style="margin-bottom: 20px;">We'd Love to <span class="text-gradient">Hear From You</span></h2>
+                    <p style="margin-bottom: 40px; color: var(--text-secondary);">
+                        Have a question, feedback, or special request? Our team is here to help. Reach out to us through
+                        any of the channels below.
+                    </p>
+
+                    <div class="contact-item">
+                        <div class="contact-icon">📍</div>
+                        <div class="contact-text">
+                            <h4>Visit Us</h4>
+                            <p>123 Spice Street, Colaba<br>Mumbai, Maharashtra 400001</p>
+                        </div>
+                    </div>
+
+                    <div class="contact-item">
+                        <div class="contact-icon">📞</div>
+                        <div class="contact-text">
+                            <h4>Call Us</h4>
+                            <p>+91 98765 43210<br>+91 22 2345 6789</p>
+                        </div>
+                    </div>
+
+                    <div class="contact-item">
+                        <div class="contact-icon">✉️</div>
+                        <div class="contact-text">
+                            <h4>Email Us</h4>
+                            <p>hello@saffronspice.com<br>reservations@saffronspice.com</p>
+                        </div>
+                    </div>
+
+                    <div class="contact-item">
+                        <div class="contact-icon">🕐</div>
+                        <div class="contact-text">
+                            <h4>Opening Hours</h4>
+                            <p>Mon - Fri: 12:00 PM - 11:00 PM<br>Sat - Sun: 11:00 AM - 11:30 PM</p>
+                        </div>
+                    </div>
+
+                    <div class="social-links" style="margin-top: 30px;">
+                        <a href="#" class="social-link" title="Facebook">📘</a>
+                        <a href="#" class="social-link" title="Instagram">📸</a>
+                        <a href="#" class="social-link" title="Twitter">🐦</a>
+                        <a href="#" class="social-link" title="YouTube">📺</a>
+                        <a href="#" class="social-link" title="WhatsApp">💬</a>
+                    </div>
+                </div>
+
+                <!-- Contact Form -->
+                <div class="contact-form-wrapper animate-on-scroll">
+                    <h3 style="margin-bottom: 30px;">Send Us a Message</h3>
+                    <form id="contactForm" class="contact-form">
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="contactName">Your Name *</label>
+                                <input type="text" id="contactName" placeholder="John Doe" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="contactEmail">Email Address *</label>
+                                <input type="email" id="contactEmail" placeholder="john@example.com" required>
+                            </div>
+                        </div>
+
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="contactPhone">Phone Number</label>
+                                <input type="tel" id="contactPhone" placeholder="+91 98765 43210">
+                            </div>
+                            <div class="form-group">
+                                <label for="contactSubject">Subject</label>
+                                <select id="contactSubject">
+                                    <option value="general">General Inquiry</option>
+                                    <option value="reservation">Reservation Query</option>
+                                    <option value="catering">Catering Service</option>
+                                    <option value="feedback">Feedback</option>
+                                    <option value="careers">Careers</option>
+                                    <option value="other">Other</option>
+                                </select>
+                            </div>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="contactMessage">Your Message *</label>
+                            <textarea id="contactMessage" placeholder="Tell us how we can help you..." rows="5"
+                                required></textarea>
+                        </div>
+
+                        <button type="submit" class="btn btn-primary" style="width: 100%;">
+                            Send Message
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Map Section -->
+    <section class="section" style="padding-top: 0;">
+        <div class="container">
+            <div class="animate-on-scroll"
+                style="border-radius: var(--radius-lg); overflow: hidden; box-shadow: var(--shadow-lg);">
+                <div
+                    style="background: var(--bg-tertiary); height: 450px; display: flex; align-items: center; justify-content: center; flex-direction: column; gap: 20px;">
+                    <span style="font-size: 6rem;">📍</span>
+                    <h3>Find Us Here</h3>
+                    <p style="color: var(--text-secondary); text-align: center; max-width: 400px;">
+                        123 Spice Street, Colaba, Mumbai<br>
+                        Near Gateway of India
+                    </p>
+                    <a href="https://maps.google.com" target="_blank" class="btn btn-primary">
+                        Open in Google Maps
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section class="section" style="background: var(--bg-secondary);">
+        <div class="container">
+            <div class="section-header animate-on-scroll">
+                <span class="section-badge">FAQ</span>
+                <h2>Frequently Asked <span class="text-gradient">Questions</span></h2>
+            </div>
+
+            <div style="max-width: 800px; margin: 0 auto;">
+                <div class="menu-item animate-on-scroll" style="margin-bottom: 16px; cursor: pointer;"
+                    onclick="this.classList.toggle('expanded')">
+                    <div class="menu-item-content" style="width: 100%;">
+                        <div style="display: flex; justify-content: space-between; align-items: center;">
+                            <h4 class="menu-item-title">Do I need a reservation?</h4>
+                            <span style="font-size: 1.5rem; transition: transform 0.3s;">+</span>
+                        </div>
+                        <p class="menu-item-description" style="margin-top: 16px; display: none;">
+                            While walk-ins are welcome, we highly recommend reservations, especially for weekends and
+                            special occasions.
+                            You can book online or call us directly.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="menu-item animate-on-scroll" style="margin-bottom: 16px; cursor: pointer;"
+                    onclick="this.classList.toggle('expanded')">
+                    <div class="menu-item-content" style="width: 100%;">
+                        <div style="display: flex; justify-content: space-between; align-items: center;">
+                            <h4 class="menu-item-title">Do you offer vegetarian/vegan options?</h4>
+                            <span style="font-size: 1.5rem; transition: transform 0.3s;">+</span>
+                        </div>
+                        <p class="menu-item-description" style="margin-top: 16px; display: none;">
+                            Absolutely! A significant portion of our menu is vegetarian, and we can accommodate vegan
+                            preferences.
+                            Just inform your server or mention it in your reservation.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="menu-item animate-on-scroll" style="margin-bottom: 16px; cursor: pointer;"
+                    onclick="this.classList.toggle('expanded')">
+                    <div class="menu-item-content" style="width: 100%;">
+                        <div style="display: flex; justify-content: space-between; align-items: center;">
+                            <h4 class="menu-item-title">What is your cancellation policy?</h4>
+                            <span style="font-size: 1.5rem; transition: transform 0.3s;">+</span>
+                        </div>
+                        <p class="menu-item-description" style="margin-top: 16px; display: none;">
+                            We kindly request cancellations at least 4 hours before your reservation time.
+                            For large groups (8+), please cancel at least 24 hours in advance.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="menu-item animate-on-scroll" style="margin-bottom: 16px; cursor: pointer;"
+                    onclick="this.classList.toggle('expanded')">
+                    <div class="menu-item-content" style="width: 100%;">
+                        <div style="display: flex; justify-content: space-between; align-items: center;">
+                            <h4 class="menu-item-title">Do you offer catering services?</h4>
+                            <span style="font-size: 1.5rem; transition: transform 0.3s;">+</span>
+                        </div>
+                        <p class="menu-item-description" style="margin-top: 16px; display: none;">
+                            Yes! We offer full-service catering for events of all sizes – from intimate gatherings to
+                            large weddings.
+                            Contact us for a customized quote.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="menu-item animate-on-scroll" style="cursor: pointer;"
+                    onclick="this.classList.toggle('expanded')">
+                    <div class="menu-item-content" style="width: 100%;">
+                        <div style="display: flex; justify-content: space-between; align-items: center;">
+                            <h4 class="menu-item-title">Is parking available?</h4>
+                            <span style="font-size: 1.5rem; transition: transform 0.3s;">+</span>
+                        </div>
+                        <p class="menu-item-description" style="margin-top: 16px; display: none;">
+                            Yes, we offer complimentary valet parking for all our guests.
+                            There's also a public parking lot within a 2-minute walk from the restaurant.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <h3>🍽️ Saffron & Spice</h3>
+                    <p>Experience the finest Indian cuisine crafted with passion and tradition.</p>
+                    <div class="footer-newsletter">
+                        <input type="email" placeholder="Enter your email">
+                        <button class="btn btn-primary">Subscribe</button>
+                    </div>
+                </div>
+
+                <div class="footer-links">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="menu.html">Our Menu</a></li>
+                        <li><a href="booking.html">Reservations</a></li>
+                        <li><a href="gallery.html">Gallery</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-links">
+                    <h4>Opening Hours</h4>
+                    <ul>
+                        <li>Monday - Friday</li>
+                        <li>12:00 PM - 11:00 PM</li>
+                        <li>Saturday - Sunday</li>
+                        <li>11:00 AM - 11:30 PM</li>
+                    </ul>
+                </div>
+
+                <div class="footer-links">
+                    <h4>Contact Us</h4>
+                    <ul>
+                        <li>📍 123 Spice Street</li>
+                        <li>Mumbai, MH 400001</li>
+                        <li>📞 +91 98765 43210</li>
+                        <li>✉️ hello@saffronspice.com</li>
+                    </ul>
+                    <div class="social-links">
+                        <a href="#" class="social-link">📘</a>
+                        <a href="#" class="social-link">📸</a>
+                        <a href="#" class="social-link">🐦</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>© 2026 Saffron & Spice. All rights reserved.</p>
+                <p>Crafted with ❤️ in India</p>
+            </div>
+        </div>
+    </footer>
+
+    <button class="scroll-top" aria-label="Scroll to top">↑</button>
+    <script src="js/main.js"></script>
+
+    <!-- FAQ Toggle Script -->
+    <script>
+        document.querySelectorAll('.menu-item[onclick]').forEach(item => {
+            item.addEventListener('click', function () {
+                const desc = this.querySelector('.menu-item-description');
+                const icon = this.querySelector('span[style*="font-size: 1.5rem"]');
+                if (desc) {
+                    if (desc.style.display === 'none' || !desc.style.display) {
+                        desc.style.display = 'block';
+                        if (icon) icon.textContent = '−';
+                    } else {
+                        desc.style.display = 'none';
+                        if (icon) icon.textContent = '+';
+                    }
+                }
+            });
+        });
+    </script>
+</body>
+
+</html>

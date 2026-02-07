@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Book your table at Saffron & Spice. Reserve now for an unforgettable dining experience with authentic Indian cuisine.">
+    <title>Book a Table | Saffron & Spice</title>
+
+    <link rel="icon" type="image/svg+xml"
+        href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🍽️</text></svg>">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Poppins:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+    <!-- Loader -->
+    <div class="loader">
+        <div class="loader-content">
+            <div class="loader-spinner"></div>
+            <p class="loader-text">Saffron & Spice</p>
+        </div>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="navbar scrolled">
+        <div class="container">
+            <a href="index.html" class="nav-logo">
+                <span style="font-size: 2rem;">🍽️</span>
+                <h2>Saffron & Spice</h2>
+            </a>
+
+            <ul class="nav-menu">
+                <li><a href="index.html" class="nav-link">Home</a></li>
+                <li><a href="about.html" class="nav-link">About</a></li>
+                <li><a href="menu.html" class="nav-link">Menu</a></li>
+                <li><a href="index.html#chefs" class="nav-link">Chefs</a></li>
+                <li><a href="gallery.html" class="nav-link">Gallery</a></li>
+                <li><a href="contact.html" class="nav-link">Contact</a></li>
+            </ul>
+
+            <div class="nav-actions">
+                <div class="theme-toggle" title="Toggle Dark/Light Mode"></div>
+                <a href="booking.html" class="btn btn-primary">Book a Table</a>
+                <button class="nav-toggle" aria-label="Toggle Menu">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <section class="page-header">
+        <div class="page-header-content">
+            <h1 class="animate-on-scroll">Book a <span class="text-gradient">Table</span></h1>
+            <div class="breadcrumb animate-on-scroll">
+                <a href="index.html">Home</a>
+                <span>›</span>
+                <span>Reservations</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- Booking Section -->
+    <section class="booking-section">
+        <div class="container">
+            <div class="booking-container">
+                <!-- Booking Steps -->
+                <div class="booking-steps animate-on-scroll">
+                    <div class="booking-step active" data-step="1">
+                        <span class="step-number">1</span>
+                        <span>Details</span>
+                    </div>
+                    <div class="booking-step" data-step="2">
+                        <span class="step-number">2</span>
+                        <span>Date & Time</span>
+                    </div>
+                    <div class="booking-step" data-step="3">
+                        <span class="step-number">3</span>
+                        <span>Confirm</span>
+                    </div>
+                </div>
+
+                <!-- Booking Form -->
+                <div class="booking-form-container animate-on-scroll">
+                    <form id="bookingForm" class="reservation-form">
+                        <!-- Personal Details -->
+                        <h3 style="margin-bottom: 24px; text-align: center;">Your Details</h3>
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="bookingName">Full Name *</label>
+                                <input type="text" id="bookingName" placeholder="Enter your full name" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="bookingEmail">Email Address *</label>
+                                <input type="email" id="bookingEmail" placeholder="your.email@example.com" required>
+                            </div>
+                        </div>
+
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="bookingPhone">Phone Number * (10 digits)</label>
+                                <input type="tel" id="bookingPhone" placeholder="9876543210" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="bookingOccasion">Occasion (Optional)</label>
+                                <select id="bookingOccasion">
+                                    <option value="">Select Occasion</option>
+                                    <option value="birthday">Birthday</option>
+                                    <option value="anniversary">Anniversary</option>
+                                    <option value="date">Romantic Date</option>
+                                    <option value="business">Business Dinner</option>
+                                    <option value="celebration">Celebration</option>
+                                    <option value="other">Other</option>
+                                </select>
+                            </div>
+                        </div>
+
+                        <!-- Date Selection -->
+                        <h3 style="margin: 40px 0 24px; text-align: center;">Select Date</h3>
+                        <div class="form-group" style="max-width: 400px; margin: 0 auto;">
+                            <label for="bookingDate">Reservation Date *</label>
+                            <input type="date" id="bookingDate" required>
+                        </div>
+
+                        <!-- Guest Count -->
+                        <h3 style="margin: 40px 0 16px; text-align: center;">Number of Guests</h3>
+                        <div class="guest-selector">
+                            <button type="button" class="guest-btn minus">−</button>
+                            <span class="guest-count">2</span>
+                            <button type="button" class="guest-btn plus">+</button>
+                        </div>
+
+                        <!-- Time Slots -->
+                        <h3 style="margin: 40px 0 24px; text-align: center;">Select Time Slot *</h3>
+                        <div class="time-slots">
+                            <div class="time-slot">12:00 PM</div>
+                            <div class="time-slot">12:30 PM</div>
+                            <div class="time-slot">1:00 PM</div>
+                            <div class="time-slot">1:30 PM</div>
+                            <div class="time-slot">2:00 PM</div>
+                            <div class="time-slot">7:00 PM</div>
+                            <div class="time-slot">7:30 PM</div>
+                            <div class="time-slot">8:00 PM</div>
+                            <div class="time-slot">8:30 PM</div>
+                            <div class="time-slot">9:00 PM</div>
+                            <div class="time-slot">9:30 PM</div>
+                            <div class="time-slot">10:00 PM</div>
+                        </div>
+
+                        <!-- Special Requests -->
+                        <h3 style="margin: 40px 0 24px; text-align: center;">Special Requests</h3>
+                        <div class="form-group">
+                            <textarea id="bookingRequests"
+                                placeholder="Any dietary requirements, allergies, or special arrangements? Let us know..."
+                                rows="4"></textarea>
+                        </div>
+
+                        <!-- Preferences -->
+                        <div
+                            style="display: flex; gap: 20px; flex-wrap: wrap; justify-content: center; margin: 30px 0;">
+                            <label style="display: flex; align-items: center; gap: 8px; cursor: pointer;">
+                                <input type="checkbox" id="windowSeat"
+                                    style="width: 18px; height: 18px; accent-color: var(--primary);">
+                                <span>Window Seat Preferred</span>
+                            </label>
+                            <label style="display: flex; align-items: center; gap: 8px; cursor: pointer;">
+                                <input type="checkbox" id="privateArea"
+                                    style="width: 18px; height: 18px; accent-color: var(--primary);">
+                                <span>Private Area</span>
+                            </label>
+                            <label style="display: flex; align-items: center; gap: 8px; cursor: pointer;">
+                                <input type="checkbox" id="highChair"
+                                    style="width: 18px; height: 18px; accent-color: var(--primary);">
+                                <span>High Chair Needed</span>
+                            </label>
+                        </div>
+
+                        <!-- Submit -->
+                        <button type="submit" class="btn btn-primary"
+                            style="width: 100%; margin-top: 20px; padding: 20px;">
+                            Confirm Reservation
+                        </button>
+
+                        <p style="text-align: center; margin-top: 20px; color: var(--text-muted); font-size: 0.9rem;">
+                            By booking, you agree to our reservation policy. We'll send a confirmation to your email.
+                        </p>
+                    </form>
+                </div>
+
+                <!-- Success Message -->
+                <div class="booking-success">
+                    <div class="success-icon">✓</div>
+                    <h2>Reservation Confirmed!</h2>
+                    <p style="font-size: 1.1rem; color: var(--text-secondary); margin: 20px 0;">
+                        Thank you for choosing Saffron & Spice. We look forward to welcoming you!
+                    </p>
+                    <div class="confirmation-details"
+                        style="background: var(--bg-tertiary); padding: 30px; border-radius: var(--radius-md); margin: 30px 0; text-align: left; max-width: 400px; margin-left: auto; margin-right: auto;">
+                        <!-- Will be populated by JavaScript -->
+                    </div>
+                    <div style="display: flex; gap: 20px; justify-content: center; flex-wrap: wrap; margin-top: 30px;">
+                        <a href="menu.html" class="btn btn-secondary">Browse Menu</a>
+                        <a href="index.html" class="btn btn-primary">Back to Home</a>
+                    </div>
+                </div>
+
+                <!-- Contact Info -->
+                <div style="text-align: center; margin-top: 50px; padding: 40px; background: var(--bg-secondary); border-radius: var(--radius-lg);"
+                    class="animate-on-scroll">
+                    <h3 style="margin-bottom: 20px;">Need Help with Your Reservation?</h3>
+                    <p style="margin-bottom: 30px; color: var(--text-secondary);">Our team is happy to assist you with
+                        special requests or large group bookings.</p>
+                    <div style="display: flex; justify-content: center; gap: 40px; flex-wrap: wrap;">
+                        <div>
+                            <span style="font-size: 2rem;">📞</span>
+                            <p style="font-weight: 600; margin-top: 8px;">+91 98765 43210</p>
+                        </div>
+                        <div>
+                            <span style="font-size: 2rem;">✉️</span>
+                            <p style="font-weight: 600; margin-top: 8px;">reservations@saffronspice.com</p>
+                        </div>
+                        <div>
+                            <span style="font-size: 2rem;">💬</span>
+                            <p style="font-weight: 600; margin-top: 8px;">WhatsApp Us</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <h3>🍽️ Saffron & Spice</h3>
+                    <p>Experience the finest Indian cuisine crafted with passion and tradition.</p>
+                    <div class="footer-newsletter">
+                        <input type="email" placeholder="Enter your email">
+                        <button class="btn btn-primary">Subscribe</button>
+                    </div>
+                </div>
+
+                <div class="footer-links">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="menu.html">Our Menu</a></li>
+                        <li><a href="booking.html">Reservations</a></li>
+                        <li><a href="gallery.html">Gallery</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-links">
+                    <h4>Opening Hours</h4>
+                    <ul>
+                        <li>Monday - Friday</li>
+                        <li>12:00 PM - 11:00 PM</li>
+                        <li>Saturday - Sunday</li>
+                        <li>11:00 AM - 11:30 PM</li>
+                    </ul>
+                </div>
+
+                <div class="footer-links">
+                    <h4>Contact Us</h4>
+                    <ul>
+                        <li>📍 123 Spice Street</li>
+                        <li>Mumbai, MH 400001</li>
+                        <li>📞 +91 98765 43210</li>
+                        <li>✉️ hello@saffronspice.com</li>
+                    </ul>
+                    <div class="social-links">
+                        <a href="#" class="social-link">📘</a>
+                        <a href="#" class="social-link">📸</a>
+                        <a href="#" class="social-link">🐦</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>© 2026 Saffron & Spice. All rights reserved.</p>
+                <p>Crafted with ❤️ in India</p>
+            </div>
+        </div>
+    </footer>
+
+    <button class="scroll-top" aria-label="Scroll to top">↑</button>
+    <script src="js/main.js"></script>
+</body>
+
+</html>

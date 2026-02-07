@@ -1,0 +1,645 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Explore our extensive menu of authentic Indian cuisine at Saffron & Spice. From classic starters to signature main courses and decadent desserts.">
+    <title>Menu | Saffron & Spice</title>
+
+    <link rel="icon" type="image/svg+xml"
+        href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🍽️</text></svg>">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Poppins:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+    <!-- Loader -->
+    <div class="loader">
+        <div class="loader-content">
+            <div class="loader-spinner"></div>
+            <p class="loader-text">Saffron & Spice</p>
+        </div>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="navbar scrolled">
+        <div class="container">
+            <a href="index.html" class="nav-logo">
+                <span style="font-size: 2rem;">🍽️</span>
+                <h2>Saffron & Spice</h2>
+            </a>
+
+            <ul class="nav-menu">
+                <li><a href="index.html" class="nav-link">Home</a></li>
+                <li><a href="about.html" class="nav-link">About</a></li>
+                <li><a href="menu.html" class="nav-link active">Menu</a></li>
+                <li><a href="index.html#chefs" class="nav-link">Chefs</a></li>
+                <li><a href="gallery.html" class="nav-link">Gallery</a></li>
+                <li><a href="contact.html" class="nav-link">Contact</a></li>
+            </ul>
+
+            <div class="nav-actions">
+                <div class="theme-toggle" title="Toggle Dark/Light Mode"></div>
+                <a href="booking.html" class="btn btn-primary">Book a Table</a>
+                <button class="nav-toggle" aria-label="Toggle Menu">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <section class="page-header">
+        <div class="page-header-content">
+            <h1 class="animate-on-scroll">Our <span class="text-gradient">Menu</span></h1>
+            <div class="breadcrumb animate-on-scroll">
+                <a href="index.html">Home</a>
+                <span>›</span>
+                <span>Menu</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- Menu Section -->
+    <section class="section menu-section">
+        <div class="container">
+            <!-- Menu Tabs -->
+            <div class="menu-tabs animate-on-scroll">
+                <button class="menu-tab active" data-category="all">All Items</button>
+                <button class="menu-tab" data-category="starters">Starters</button>
+                <button class="menu-tab" data-category="main">Main Course</button>
+                <button class="menu-tab" data-category="biryani">Biryani</button>
+                <button class="menu-tab" data-category="breads">Breads</button>
+                <button class="menu-tab" data-category="desserts">Desserts</button>
+                <button class="menu-tab" data-category="beverages">Beverages</button>
+            </div>
+
+            <!-- Menu Grid -->
+            <div class="menu-grid">
+                <!-- STARTERS -->
+                <div class="menu-item animate-on-scroll" data-category="starters">
+                    <div class="menu-item-image">
+                        <img src="https://images.unsplash.com/photo-1631452180519-c014fe946bc7?w=200&q=80"
+                            alt="Paneer Tikka">
+                    </div>
+                    <div class="menu-item-content">
+                        <div class="menu-item-header">
+                            <h4 class="menu-item-title">Paneer Tikka</h4>
+                            <span class="menu-item-price">₹349</span>
+                        </div>
+                        <p class="menu-item-description">Char-grilled cottage cheese marinated in spiced yogurt, served
+                            with mint chutney.</p>
+                        <div class="menu-item-tags">
+                            <span class="menu-tag veg">Vegetarian</span>
+                            <span class="menu-tag">Bestseller</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="menu-item animate-on-scroll" data-category="starters">
+                    <div class="menu-item-image">
+                        <img src="https://images.unsplash.com/photo-1599487488170-d11ec9c172f0?w=200&q=80"
+                            alt="Chicken Tikka">
+                    </div>
+                    <div class="menu-item-content">
+                        <div class="menu-item-header">
+                            <h4 class="menu-item-title">Chicken Tikka</h4>
+                            <span class="menu-item-price">₹399</span>
+                        </div>
+                        <p class="menu-item-description">Tender chicken pieces marinated in traditional spices, grilled
+                            to perfection.</p>
+                        <div class="menu-item-tags">
+                            <span class="menu-tag non-veg">Non-Veg</span>
+                            <span class="menu-tag spicy">Medium</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="menu-item animate-on-scroll" data-category="starters">
+                    <div class="menu-item-image">
+                        <img src="https://images.unsplash.com/photo-1601050690597-df0568f70950?w=200&q=80" alt="Samosa">
+                    </div>
+                    <div class="menu-item-content">
+                        <div class="menu-item-header">
+                            <h4 class="menu-item-title">Punjabi Samosa</h4>
+                            <span class="menu-item-price">₹149</span>
+                        </div>
+                        <p class="menu-item-description">Crispy pastry filled with spiced potatoes and peas, served with
+                            chutneys.</p>
+                        <div class="menu-item-tags">
+                            <span class="menu-tag veg">Vegetarian</span>
+                            <span class="menu-tag">Classic</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="menu-item animate-on-scroll" data-category="starters">
+                    <div class="menu-item-image">
+                        <img src="https://images.unsplash.com/photo-1567188040759-fb8a883dc6d6?w=200&q=80"
+                            alt="Kebab Platter">
+                    </div>
+                    <div class="menu-item-content">
+                        <div class="menu-item-header">
+                            <h4 class="menu-item-title">Seekh Kebab</h4>
+                            <span class="menu-item-price">₹449</span>
+                        </div>
+                        <p class="menu-item-description">Minced lamb on skewers, grilled with aromatic spices and herbs.
+                        </p>
+                        <div class="menu-item-tags">
+                            <span class="menu-tag non-veg">Non-Veg</span>
+                            <span class="menu-tag spicy">Spicy</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="menu-item animate-on-scroll" data-category="starters">
+                    <div class="menu-item-image">
+                        <img src="https://images.unsplash.com/photo-1606491956689-2ea866880c84?w=200&q=80"
+                            alt="Aloo Tikki">
+                    </div>
+                    <div class="menu-item-content">
+                        <div class="menu-item-header">
+                            <h4 class="menu-item-title">Aloo Tikki Chaat</h4>
+                            <span class="menu-item-price">₹199</span>
+                        </div>
+                        <p class="menu-item-description">Crispy potato patties topped with yogurt, chutneys, and crispy
+                            sev.</p>
+                        <div class="menu-item-tags">
+                            <span class="menu-tag veg">Vegetarian</span>
+                            <span class="menu-tag">Street Style</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- MAIN COURSE -->
+                <div class="menu-item animate-on-scroll" data-category="main">
+                    <div class="menu-item-image">
+                        <img src="https://images.unsplash.com/photo-1603894584373-5ac82b2ae398?w=200&q=80"
+                            alt="Butter Chicken">
+                    </div>
+                    <div class="menu-item-content">
+                        <div class="menu-item-header">
+                            <h4 class="menu-item-title">Butter Chicken</h4>
+                            <span class="menu-item-price">₹549</span>
+                        </div>
+                        <p class="menu-item-description">Tandoori chicken in rich, creamy tomato gravy with butter and
+                            cream.</p>
+                        <div class="menu-item-tags">
+                            <span class="menu-tag non-veg">Non-Veg</span>
+                            <span class="menu-tag">Chef's Special</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="menu-item animate-on-scroll" data-category="main">
+                    <div class="menu-item-image">
+                        <img src="https://images.unsplash.com/photo-1565557623262-b51c2513a641?w=200&q=80"
+                            alt="Palak Paneer">
+                    </div>
+                    <div class="menu-item-content">
+                        <div class="menu-item-header">
+                            <h4 class="menu-item-title">Palak Paneer</h4>
+                            <span class="menu-item-price">₹399</span>
+                        </div>
+                        <p class="menu-item-description">Cottage cheese cubes in creamy spinach gravy, delicately
+                            spiced.</p>
+                        <div class="menu-item-tags">
+                            <span class="menu-tag veg">Vegetarian</span>
+                            <span class="menu-tag">Healthy</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="menu-item animate-on-scroll" data-category="main">
+                    <div class="menu-item-image">
+                        <img src="https://images.unsplash.com/photo-1574653853027-5d04e4f5eb30?w=200&q=80"
+                            alt="Rogan Josh">
+                    </div>
+                    <div class="menu-item-content">
+                        <div class="menu-item-header">
+                            <h4 class="menu-item-title">Rogan Josh</h4>
+                            <span class="menu-item-price">₹649</span>
+                        </div>
+                        <p class="menu-item-description">Aromatic Kashmiri lamb curry slow-cooked with traditional
+                            spices.</p>
+                        <div class="menu-item-tags">
+                            <span class="menu-tag non-veg">Non-Veg</span>
+                            <span class="menu-tag spicy">Medium</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="menu-item animate-on-scroll" data-category="main">
+                    <div class="menu-item-image">
+                        <img src="https://images.unsplash.com/photo-1585937421612-70a008356fbe?w=200&q=80"
+                            alt="Dal Makhani">
+                    </div>
+                    <div class="menu-item-content">
+                        <div class="menu-item-header">
+                            <h4 class="menu-item-title">Dal Makhani</h4>
+                            <span class="menu-item-price">₹349</span>
+                        </div>
+                        <p class="menu-item-description">Black lentils slow-cooked overnight with cream, butter, and
+                            spices.</p>
+                        <div class="menu-item-tags">
+                            <span class="menu-tag veg">Vegetarian</span>
+                            <span class="menu-tag">Signature</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="menu-item animate-on-scroll" data-category="main">
+                    <div class="menu-item-image">
+                        <img src="https://images.unsplash.com/photo-1631515243349-e0cb75fb8d3a?w=200&q=80"
+                            alt="Prawn Curry">
+                    </div>
+                    <div class="menu-item-content">
+                        <div class="menu-item-header">
+                            <h4 class="menu-item-title">Goan Prawn Curry</h4>
+                            <span class="menu-item-price">₹699</span>
+                        </div>
+                        <p class="menu-item-description">Fresh prawns in coconut-based curry with Goan spices and kokum.
+                        </p>
+                        <div class="menu-item-tags">
+                            <span class="menu-tag non-veg">Seafood</span>
+                            <span class="menu-tag spicy">Spicy</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="menu-item animate-on-scroll" data-category="main">
+                    <div class="menu-item-image">
+                        <img src="https://images.unsplash.com/photo-1455619452474-d2be8b1e70cd?w=200&q=80"
+                            alt="Kadai Paneer">
+                    </div>
+                    <div class="menu-item-content">
+                        <div class="menu-item-header">
+                            <h4 class="menu-item-title">Kadai Paneer</h4>
+                            <span class="menu-item-price">₹379</span>
+                        </div>
+                        <p class="menu-item-description">Cottage cheese with bell peppers in spicy kadai masala gravy.
+                        </p>
+                        <div class="menu-item-tags">
+                            <span class="menu-tag veg">Vegetarian</span>
+                            <span class="menu-tag spicy">Spicy</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- BIRYANI -->
+                <div class="menu-item animate-on-scroll" data-category="biryani">
+                    <div class="menu-item-image">
+                        <img src="https://images.unsplash.com/photo-1563379091339-03b21ab4a4f8?w=200&q=80"
+                            alt="Hyderabadi Biryani">
+                    </div>
+                    <div class="menu-item-content">
+                        <div class="menu-item-header">
+                            <h4 class="menu-item-title">Hyderabadi Dum Biryani</h4>
+                            <span class="menu-item-price">₹499</span>
+                        </div>
+                        <p class="menu-item-description">Fragrant basmati rice with tender mutton, saffron, and aromatic
+                            spices.</p>
+                        <div class="menu-item-tags">
+                            <span class="menu-tag non-veg">Non-Veg</span>
+                            <span class="menu-tag">Bestseller</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="menu-item animate-on-scroll" data-category="biryani">
+                    <div class="menu-item-image">
+                        <img src="https://images.unsplash.com/photo-1589302168068-964664d93dc0?w=200&q=80"
+                            alt="Chicken Biryani">
+                    </div>
+                    <div class="menu-item-content">
+                        <div class="menu-item-header">
+                            <h4 class="menu-item-title">Lucknowi Chicken Biryani</h4>
+                            <span class="menu-item-price">₹449</span>
+                        </div>
+                        <p class="menu-item-description">Awadhi style biryani with tender chicken, rose water, and
+                            kewra.</p>
+                        <div class="menu-item-tags">
+                            <span class="menu-tag non-veg">Non-Veg</span>
+                            <span class="menu-tag">Royal</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="menu-item animate-on-scroll" data-category="biryani">
+                    <div class="menu-item-image">
+                        <img src="https://images.unsplash.com/photo-1642821373181-696a54913e93?w=200&q=80"
+                            alt="Veg Biryani">
+                    </div>
+                    <div class="menu-item-content">
+                        <div class="menu-item-header">
+                            <h4 class="menu-item-title">Vegetable Dum Biryani</h4>
+                            <span class="menu-item-price">₹349</span>
+                        </div>
+                        <p class="menu-item-description">Mixed vegetables with basmati rice, saffron, and whole spices.
+                        </p>
+                        <div class="menu-item-tags">
+                            <span class="menu-tag veg">Vegetarian</span>
+                            <span class="menu-tag">Aromatic</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- BREADS -->
+                <div class="menu-item animate-on-scroll" data-category="breads">
+                    <div class="menu-item-image">
+                        <img src="https://images.unsplash.com/photo-1565557623262-b51c2513a641?w=200&q=80"
+                            alt="Butter Naan">
+                    </div>
+                    <div class="menu-item-content">
+                        <div class="menu-item-header">
+                            <h4 class="menu-item-title">Butter Naan</h4>
+                            <span class="menu-item-price">₹79</span>
+                        </div>
+                        <p class="menu-item-description">Soft leavened bread baked in tandoor, brushed with butter.</p>
+                        <div class="menu-item-tags">
+                            <span class="menu-tag veg">Vegetarian</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="menu-item animate-on-scroll" data-category="breads">
+                    <div class="menu-item-image">
+                        <img src="https://images.unsplash.com/photo-1606491956689-2ea866880c84?w=200&q=80"
+                            alt="Garlic Naan">
+                    </div>
+                    <div class="menu-item-content">
+                        <div class="menu-item-header">
+                            <h4 class="menu-item-title">Garlic Naan</h4>
+                            <span class="menu-item-price">₹99</span>
+                        </div>
+                        <p class="menu-item-description">Naan topped with fresh garlic, coriander, and butter.</p>
+                        <div class="menu-item-tags">
+                            <span class="menu-tag veg">Vegetarian</span>
+                            <span class="menu-tag">Popular</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="menu-item animate-on-scroll" data-category="breads">
+                    <div class="menu-item-image">
+                        <img src="https://images.unsplash.com/photo-1574653853027-5d04e4f5eb30?w=200&q=80"
+                            alt="Tandoori Roti">
+                    </div>
+                    <div class="menu-item-content">
+                        <div class="menu-item-header">
+                            <h4 class="menu-item-title">Tandoori Roti</h4>
+                            <span class="menu-item-price">₹49</span>
+                        </div>
+                        <p class="menu-item-description">Whole wheat bread baked in clay oven, healthy and wholesome.
+                        </p>
+                        <div class="menu-item-tags">
+                            <span class="menu-tag veg">Vegetarian</span>
+                            <span class="menu-tag">Healthy</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="menu-item animate-on-scroll" data-category="breads">
+                    <div class="menu-item-image">
+                        <img src="https://images.unsplash.com/photo-1601050690597-df0568f70950?w=200&q=80"
+                            alt="Stuffed Kulcha">
+                    </div>
+                    <div class="menu-item-content">
+                        <div class="menu-item-header">
+                            <h4 class="menu-item-title">Amritsari Kulcha</h4>
+                            <span class="menu-item-price">₹129</span>
+                        </div>
+                        <p class="menu-item-description">Stuffed bread with spiced potato filling, served with chhole.
+                        </p>
+                        <div class="menu-item-tags">
+                            <span class="menu-tag veg">Vegetarian</span>
+                            <span class="menu-tag">Stuffed</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- DESSERTS -->
+                <div class="menu-item animate-on-scroll" data-category="desserts">
+                    <div class="menu-item-image">
+                        <img src="https://images.unsplash.com/photo-1571115764595-644a1f56a55c?w=200&q=80"
+                            alt="Gulab Jamun">
+                    </div>
+                    <div class="menu-item-content">
+                        <div class="menu-item-header">
+                            <h4 class="menu-item-title">Gulab Jamun</h4>
+                            <span class="menu-item-price">₹149</span>
+                        </div>
+                        <p class="menu-item-description">Soft milk dumplings soaked in rose-scented sugar syrup.</p>
+                        <div class="menu-item-tags">
+                            <span class="menu-tag veg">Vegetarian</span>
+                            <span class="menu-tag">Classic</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="menu-item animate-on-scroll" data-category="desserts">
+                    <div class="menu-item-image">
+                        <img src="https://images.unsplash.com/photo-1567206563064-6f60f40a2b57?w=200&q=80"
+                            alt="Ras Malai">
+                    </div>
+                    <div class="menu-item-content">
+                        <div class="menu-item-header">
+                            <h4 class="menu-item-title">Ras Malai</h4>
+                            <span class="menu-item-price">₹179</span>
+                        </div>
+                        <p class="menu-item-description">Soft paneer balls in saffron and cardamom-flavored cream.</p>
+                        <div class="menu-item-tags">
+                            <span class="menu-tag veg">Vegetarian</span>
+                            <span class="menu-tag">Premium</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="menu-item animate-on-scroll" data-category="desserts">
+                    <div class="menu-item-image">
+                        <img src="https://images.unsplash.com/photo-1551024601-bec78aea704b?w=200&q=80" alt="Kheer">
+                    </div>
+                    <div class="menu-item-content">
+                        <div class="menu-item-header">
+                            <h4 class="menu-item-title">Badam Kheer</h4>
+                            <span class="menu-item-price">₹169</span>
+                        </div>
+                        <p class="menu-item-description">Rich rice pudding with almonds, saffron, and rose water.</p>
+                        <div class="menu-item-tags">
+                            <span class="menu-tag veg">Vegetarian</span>
+                            <span class="menu-tag">Traditional</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="menu-item animate-on-scroll" data-category="desserts">
+                    <div class="menu-item-image">
+                        <img src="https://images.unsplash.com/photo-1488477181946-6428a0291777?w=200&q=80" alt="Kulfi">
+                    </div>
+                    <div class="menu-item-content">
+                        <div class="menu-item-header">
+                            <h4 class="menu-item-title">Malai Kulfi</h4>
+                            <span class="menu-item-price">₹129</span>
+                        </div>
+                        <p class="menu-item-description">Traditional Indian ice cream with pistachios and cardamom.</p>
+                        <div class="menu-item-tags">
+                            <span class="menu-tag veg">Vegetarian</span>
+                            <span class="menu-tag">Frozen</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- BEVERAGES -->
+                <div class="menu-item animate-on-scroll" data-category="beverages">
+                    <div class="menu-item-image">
+                        <img src="https://images.unsplash.com/photo-1544252890-c8a445de1db2?w=200&q=80"
+                            alt="Masala Chai">
+                    </div>
+                    <div class="menu-item-content">
+                        <div class="menu-item-header">
+                            <h4 class="menu-item-title">Masala Chai</h4>
+                            <span class="menu-item-price">₹79</span>
+                        </div>
+                        <p class="menu-item-description">Traditional Indian spiced tea with ginger, cardamom, and
+                            cinnamon.</p>
+                        <div class="menu-item-tags">
+                            <span class="menu-tag veg">Vegetarian</span>
+                            <span class="menu-tag">Hot</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="menu-item animate-on-scroll" data-category="beverages">
+                    <div class="menu-item-image">
+                        <img src="https://images.unsplash.com/photo-1587314168485-3236d6710814?w=200&q=80"
+                            alt="Mango Lassi">
+                    </div>
+                    <div class="menu-item-content">
+                        <div class="menu-item-header">
+                            <h4 class="menu-item-title">Mango Lassi</h4>
+                            <span class="menu-item-price">₹149</span>
+                        </div>
+                        <p class="menu-item-description">Creamy yogurt smoothie blended with fresh Alphonso mangoes.</p>
+                        <div class="menu-item-tags">
+                            <span class="menu-tag veg">Vegetarian</span>
+                            <span class="menu-tag">Refreshing</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="menu-item animate-on-scroll" data-category="beverages">
+                    <div class="menu-item-image">
+                        <img src="https://images.unsplash.com/photo-1534353473418-4cfa6c56fd38?w=200&q=80"
+                            alt="Fresh Lime Soda">
+                    </div>
+                    <div class="menu-item-content">
+                        <div class="menu-item-header">
+                            <h4 class="menu-item-title">Fresh Lime Soda</h4>
+                            <span class="menu-item-price">₹99</span>
+                        </div>
+                        <p class="menu-item-description">Refreshing lime juice with soda, mint, and a hint of black
+                            salt.</p>
+                        <div class="menu-item-tags">
+                            <span class="menu-tag veg">Vegetarian</span>
+                            <span class="menu-tag">Cool</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="menu-item animate-on-scroll" data-category="beverages">
+                    <div class="menu-item-image">
+                        <img src="https://images.unsplash.com/photo-1571950006600-d06e7c65f2c0?w=200&q=80"
+                            alt="Rose Sherbat">
+                    </div>
+                    <div class="menu-item-content">
+                        <div class="menu-item-header">
+                            <h4 class="menu-item-title">Rose Sherbat</h4>
+                            <span class="menu-item-price">₹119</span>
+                        </div>
+                        <p class="menu-item-description">Traditional rose-flavored drink with basil seeds and ice.</p>
+                        <div class="menu-item-tags">
+                            <span class="menu-tag veg">Vegetarian</span>
+                            <span class="menu-tag">Traditional</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- CTA -->
+            <div style="text-align: center; margin-top: 60px;" class="animate-on-scroll">
+                <p style="font-size: 1.2rem; margin-bottom: 20px;">Ready to experience these flavors?</p>
+                <a href="booking.html" class="btn btn-primary">Reserve Your Table Now</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <h3>🍽️ Saffron & Spice</h3>
+                    <p>Experience the finest Indian cuisine crafted with passion and tradition.</p>
+                    <div class="footer-newsletter">
+                        <input type="email" placeholder="Enter your email">
+                        <button class="btn btn-primary">Subscribe</button>
+                    </div>
+                </div>
+
+                <div class="footer-links">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="menu.html">Our Menu</a></li>
+                        <li><a href="booking.html">Reservations</a></li>
+                        <li><a href="gallery.html">Gallery</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-links">
+                    <h4>Opening Hours</h4>
+                    <ul>
+                        <li>Monday - Friday</li>
+                        <li>12:00 PM - 11:00 PM</li>
+                        <li>Saturday - Sunday</li>
+                        <li>11:00 AM - 11:30 PM</li>
+                    </ul>
+                </div>
+
+                <div class="footer-links">
+                    <h4>Contact Us</h4>
+                    <ul>
+                        <li>📍 123 Spice Street</li>
+                        <li>Mumbai, MH 400001</li>
+                        <li>📞 +91 98765 43210</li>
+                        <li>✉️ hello@saffronspice.com</li>
+                    </ul>
+                    <div class="social-links">
+                        <a href="#" class="social-link">📘</a>
+                        <a href="#" class="social-link">📸</a>
+                        <a href="#" class="social-link">🐦</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>© 2026 Saffron & Spice. All rights reserved.</p>
+                <p>Crafted with ❤️ in India</p>
+            </div>
+        </div>
+    </footer>
+
+    <button class="scroll-top" aria-label="Scroll to top">↑</button>
+    <script src="js/main.js"></script>
+</body>
+
+</html>

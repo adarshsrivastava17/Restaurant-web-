@@ -1,0 +1,354 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Browse our gallery of beautiful food photography, restaurant ambiance, and memorable moments at Saffron & Spice.">
+    <title>Gallery | Saffron & Spice</title>
+
+    <link rel="icon" type="image/svg+xml"
+        href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🍽️</text></svg>">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Poppins:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+    <!-- Loader -->
+    <div class="loader">
+        <div class="loader-content">
+            <div class="loader-spinner"></div>
+            <p class="loader-text">Saffron & Spice</p>
+        </div>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="navbar scrolled">
+        <div class="container">
+            <a href="index.html" class="nav-logo">
+                <span style="font-size: 2rem;">🍽️</span>
+                <h2>Saffron & Spice</h2>
+            </a>
+
+            <ul class="nav-menu">
+                <li><a href="index.html" class="nav-link">Home</a></li>
+                <li><a href="about.html" class="nav-link">About</a></li>
+                <li><a href="menu.html" class="nav-link">Menu</a></li>
+                <li><a href="index.html#chefs" class="nav-link">Chefs</a></li>
+                <li><a href="gallery.html" class="nav-link active">Gallery</a></li>
+                <li><a href="contact.html" class="nav-link">Contact</a></li>
+            </ul>
+
+            <div class="nav-actions">
+                <div class="theme-toggle" title="Toggle Dark/Light Mode"></div>
+                <a href="booking.html" class="btn btn-primary">Book a Table</a>
+                <button class="nav-toggle" aria-label="Toggle Menu">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <section class="page-header">
+        <div class="page-header-content">
+            <h1 class="animate-on-scroll">Our <span class="text-gradient">Gallery</span></h1>
+            <div class="breadcrumb animate-on-scroll">
+                <a href="index.html">Home</a>
+                <span>›</span>
+                <span>Gallery</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section class="section">
+        <div class="container">
+            <div class="section-header animate-on-scroll">
+                <span class="section-badge">Visual Journey</span>
+                <h2>A Feast for <span class="text-gradient">Your Eyes</span></h2>
+                <p>Explore the beauty of our culinary creations, elegant ambiance, and memorable moments.</p>
+            </div>
+
+            <!-- Gallery Filter Tabs -->
+            <div class="menu-tabs animate-on-scroll" style="margin-bottom: 40px;">
+                <button class="menu-tab active" data-filter="all">All Photos</button>
+                <button class="menu-tab" data-filter="food">Food</button>
+                <button class="menu-tab" data-filter="ambiance">Ambiance</button>
+                <button class="menu-tab" data-filter="events">Events</button>
+            </div>
+
+            <!-- Gallery Grid -->
+            <div class="gallery-grid animate-on-scroll">
+                <!-- Large Featured Image -->
+                <div class="gallery-item" data-category="food" data-title="Signature Biryani">
+                    <img src="https://images.unsplash.com/photo-1563379091339-03b21ab4a4f8?w=1200&q=80"
+                        alt="Signature Biryani">
+                    <div class="gallery-overlay">
+                        <h4>Signature Biryani</h4>
+                    </div>
+                </div>
+
+                <div class="gallery-item" data-category="ambiance" data-title="Restaurant Interior">
+                    <img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=800&q=80"
+                        alt="Restaurant Interior">
+                    <div class="gallery-overlay">
+                        <h4>Restaurant Interior</h4>
+                    </div>
+                </div>
+
+                <div class="gallery-item" data-category="food" data-title="Butter Chicken">
+                    <img src="https://images.unsplash.com/photo-1603894584373-5ac82b2ae398?w=800&q=80"
+                        alt="Butter Chicken">
+                    <div class="gallery-overlay">
+                        <h4>Butter Chicken</h4>
+                    </div>
+                </div>
+
+                <div class="gallery-item" data-category="ambiance" data-title="Private Dining Room">
+                    <img src="https://images.unsplash.com/photo-1559339352-11d035aa65de?w=1200&q=80"
+                        alt="Private Dining">
+                    <div class="gallery-overlay">
+                        <h4>Private Dining Room</h4>
+                    </div>
+                </div>
+
+                <div class="gallery-item" data-category="food" data-title="Paneer Tikka">
+                    <img src="https://images.unsplash.com/photo-1631452180519-c014fe946bc7?w=800&q=80"
+                        alt="Paneer Tikka">
+                    <div class="gallery-overlay">
+                        <h4>Paneer Tikka</h4>
+                    </div>
+                </div>
+
+                <div class="gallery-item" data-category="events" data-title="Wedding Celebration">
+                    <img src="https://images.unsplash.com/photo-1519671482749-fd09be7ccebf?w=800&q=80"
+                        alt="Wedding Event">
+                    <div class="gallery-overlay">
+                        <h4>Wedding Celebration</h4>
+                    </div>
+                </div>
+
+                <div class="gallery-item" data-category="food" data-title="Dessert Platter">
+                    <img src="https://images.unsplash.com/photo-1571115764595-644a1f56a55c?w=800&q=80"
+                        alt="Dessert Platter">
+                    <div class="gallery-overlay">
+                        <h4>Dessert Platter</h4>
+                    </div>
+                </div>
+
+                <div class="gallery-item" data-category="ambiance" data-title="Bar & Lounge">
+                    <img src="https://images.unsplash.com/photo-1470337458703-46ad1756a187?w=800&q=80" alt="Bar Area">
+                    <div class="gallery-overlay">
+                        <h4>Bar & Lounge</h4>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Second Gallery Grid -->
+            <div class="gallery-grid animate-on-scroll" style="margin-top: 20px;">
+                <div class="gallery-item" data-category="food" data-title="Tandoori Platter">
+                    <img src="https://images.unsplash.com/photo-1599487488170-d11ec9c172f0?w=1200&q=80"
+                        alt="Tandoori Platter">
+                    <div class="gallery-overlay">
+                        <h4>Tandoori Platter</h4>
+                    </div>
+                </div>
+
+                <div class="gallery-item" data-category="events" data-title="Birthday Celebration">
+                    <img src="https://images.unsplash.com/photo-1530103862676-de8c9debad1d?w=800&q=80"
+                        alt="Birthday Party">
+                    <div class="gallery-overlay">
+                        <h4>Birthday Celebration</h4>
+                    </div>
+                </div>
+
+                <div class="gallery-item" data-category="ambiance" data-title="Outdoor Seating">
+                    <img src="https://images.unsplash.com/photo-1544148103-0773bf10d330?w=800&q=80" alt="Outdoor Area">
+                    <div class="gallery-overlay">
+                        <h4>Outdoor Seating</h4>
+                    </div>
+                </div>
+
+                <div class="gallery-item" data-category="food" data-title="Fresh Naan Breads">
+                    <img src="https://images.unsplash.com/photo-1565557623262-b51c2513a641?w=1200&q=80"
+                        alt="Naan Bread">
+                    <div class="gallery-overlay">
+                        <h4>Fresh Naan Breads</h4>
+                    </div>
+                </div>
+
+                <div class="gallery-item" data-category="events" data-title="Corporate Dinner">
+                    <img src="https://images.unsplash.com/photo-1511795409834-ef04bbd61622?w=800&q=80"
+                        alt="Corporate Event">
+                    <div class="gallery-overlay">
+                        <h4>Corporate Dinner</h4>
+                    </div>
+                </div>
+
+                <div class="gallery-item" data-category="food" data-title="Mango Lassi">
+                    <img src="https://images.unsplash.com/photo-1587314168485-3236d6710814?w=800&q=80"
+                        alt="Mango Lassi">
+                    <div class="gallery-overlay">
+                        <h4>Mango Lassi</h4>
+                    </div>
+                </div>
+
+                <div class="gallery-item" data-category="ambiance" data-title="Table Setting">
+                    <img src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=800&q=80"
+                        alt="Table Setting">
+                    <div class="gallery-overlay">
+                        <h4>Table Setting</h4>
+                    </div>
+                </div>
+
+                <div class="gallery-item" data-category="food" data-title="Chef's Special Thali">
+                    <img src="https://images.unsplash.com/photo-1585937421612-70a008356fbe?w=800&q=80" alt="Thali">
+                    <div class="gallery-overlay">
+                        <h4>Chef's Special Thali</h4>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Instagram Section -->
+    <section class="section" style="background: var(--bg-secondary);">
+        <div class="container" style="text-align: center;">
+            <div class="animate-on-scroll">
+                <span class="section-badge">Follow Us</span>
+                <h2 style="margin-bottom: 20px;">Join Our <span class="text-gradient">Instagram</span> Family</h2>
+                <p style="max-width: 600px; margin: 0 auto 30px; color: var(--text-secondary);">
+                    Get daily inspiration, behind-the-scenes content, and exclusive offers by following us on Instagram.
+                </p>
+                <a href="https://instagram.com" target="_blank" class="btn btn-primary" style="gap: 12px;">
+                    <span style="font-size: 1.5rem;">📸</span>
+                    @SaffronAndSpice
+                </a>
+                <p style="margin-top: 20px; color: var(--text-muted);">50K+ Followers • 500+ Posts</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="section" style="text-align: center;">
+        <div class="container">
+            <div class="animate-on-scroll">
+                <h2 style="margin-bottom: 20px;">Ready to Create Your Own <span class="text-gradient">Memories?</span>
+                </h2>
+                <p style="max-width: 600px; margin: 0 auto 30px; color: var(--text-secondary);">
+                    Book your table today and experience the magic of Saffron & Spice in person.
+                </p>
+                <div style="display: flex; gap: 20px; justify-content: center; flex-wrap: wrap;">
+                    <a href="booking.html" class="btn btn-primary">Make a Reservation</a>
+                    <a href="contact.html" class="btn btn-secondary">Contact Us</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Lightbox -->
+    <div class="lightbox">
+        <button class="lightbox-close">×</button>
+        <button class="lightbox-nav lightbox-prev">‹</button>
+        <button class="lightbox-nav lightbox-next">›</button>
+        <div class="lightbox-content">
+            <img src="" alt="Gallery Image">
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <h3>🍽️ Saffron & Spice</h3>
+                    <p>Experience the finest Indian cuisine crafted with passion and tradition.</p>
+                    <div class="footer-newsletter">
+                        <input type="email" placeholder="Enter your email">
+                        <button class="btn btn-primary">Subscribe</button>
+                    </div>
+                </div>
+
+                <div class="footer-links">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="menu.html">Our Menu</a></li>
+                        <li><a href="booking.html">Reservations</a></li>
+                        <li><a href="gallery.html">Gallery</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-links">
+                    <h4>Opening Hours</h4>
+                    <ul>
+                        <li>Monday - Friday</li>
+                        <li>12:00 PM - 11:00 PM</li>
+                        <li>Saturday - Sunday</li>
+                        <li>11:00 AM - 11:30 PM</li>
+                    </ul>
+                </div>
+
+                <div class="footer-links">
+                    <h4>Contact Us</h4>
+                    <ul>
+                        <li>📍 123 Spice Street</li>
+                        <li>Mumbai, MH 400001</li>
+                        <li>📞 +91 98765 43210</li>
+                        <li>✉️ hello@saffronspice.com</li>
+                    </ul>
+                    <div class="social-links">
+                        <a href="#" class="social-link">📘</a>
+                        <a href="#" class="social-link">📸</a>
+                        <a href="#" class="social-link">🐦</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>© 2026 Saffron & Spice. All rights reserved.</p>
+                <p>Crafted with ❤️ in India</p>
+            </div>
+        </div>
+    </footer>
+
+    <button class="scroll-top" aria-label="Scroll to top">↑</button>
+    <script src="js/main.js"></script>
+
+    <!-- Gallery Filter Script -->
+    <script>
+        // Gallery Filter
+        const filterTabs = document.querySelectorAll('.menu-tab[data-filter]');
+        const galleryItems = document.querySelectorAll('.gallery-item');
+
+        filterTabs.forEach(tab => {
+            tab.addEventListener('click', () => {
+                // Update active tab
+                filterTabs.forEach(t => t.classList.remove('active'));
+                tab.classList.add('active');
+
+                const filter = tab.dataset.filter;
+
+                galleryItems.forEach(item => {
+                    if (filter === 'all' || item.dataset.category === filter) {
+                        item.style.display = 'block';
+                        item.style.animation = 'fadeInUp 0.5s ease forwards';
+                    } else {
+                        item.style.display = 'none';
+                    }
+                });
+            });
+        });
+    </script>
+</body>
+
+</html>

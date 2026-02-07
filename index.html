@@ -1,0 +1,610 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Saffron & Spice - Experience the finest Indian culinary artistry. Authentic flavors, premium dining experience, and unforgettable moments await you.">
+    <meta name="keywords" content="Indian restaurant, fine dining, authentic cuisine, reservations, best restaurant">
+    <meta name="author" content="Saffron & Spice">
+
+    <title>Saffron & Spice | Premium Indian Cuisine</title>
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/svg+xml"
+        href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🍽️</text></svg>">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Poppins:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+
+    <!-- Main Stylesheet -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+    <!-- Loader -->
+    <div class="loader">
+        <div class="loader-content">
+            <div class="loader-spinner"></div>
+            <p class="loader-text">Saffron & Spice</p>
+        </div>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="container">
+            <a href="index.html" class="nav-logo">
+                <span style="font-size: 2rem;">🍽️</span>
+                <h2>Saffron & Spice</h2>
+            </a>
+
+            <ul class="nav-menu">
+                <li><a href="index.html" class="nav-link active">Home</a></li>
+                <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="menu.html" class="nav-link">Menu</a></li>
+                <li><a href="#chefs" class="nav-link">Chefs</a></li>
+                <li><a href="gallery.html" class="nav-link">Gallery</a></li>
+                <li><a href="contact.html" class="nav-link">Contact</a></li>
+            </ul>
+
+            <div class="nav-actions">
+                <div class="theme-toggle" title="Toggle Dark/Light Mode"></div>
+                <a href="booking.html" class="btn btn-primary">Book a Table</a>
+                <button class="nav-toggle" aria-label="Toggle Menu">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-bg">
+            <img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=1920&q=80"
+                alt="Restaurant Interior">
+        </div>
+        <div class="container">
+            <div class="hero-content">
+                <div class="hero-text">
+                    <div class="hero-badge">
+                        <span>⭐</span>
+                        Award-Winning Cuisine
+                    </div>
+                    <h1 class="hero-title">
+                        Experience the Art of <span class="highlight">Authentic</span> Indian Flavors
+                    </h1>
+                    <p class="hero-description">
+                        Embark on a culinary journey through India's rich heritage. Our master chefs craft each dish
+                        with passion,
+                        using traditional recipes and the finest spices to create an unforgettable dining experience.
+                    </p>
+                    <div class="hero-buttons">
+                        <a href="booking.html" class="btn btn-primary">
+                            Reserve Your Table
+                            <span>→</span>
+                        </a>
+                        <a href="menu.html" class="btn btn-secondary">
+                            Explore Menu
+                        </a>
+                    </div>
+                    <div class="hero-stats">
+                        <div class="stat-item">
+                            <div class="stat-number" data-count="15">0</div>
+                            <div class="stat-label">Years Experience</div>
+                        </div>
+                        <div class="stat-item">
+                            <div class="stat-number" data-count="50">0</div>
+                            <div class="stat-label">Master Chefs</div>
+                        </div>
+                        <div class="stat-item">
+                            <div class="stat-number" data-count="100">0</div>
+                            <div class="stat-label">Signature Dishes</div>
+                        </div>
+                    </div>
+                </div>
+                <div class="hero-image">
+                    <div class="hero-image-main">
+                        <img src="https://images.unsplash.com/photo-1585937421612-70a008356fbe?w=800&q=80"
+                            alt="Signature Dish">
+                    </div>
+                    <div class="floating-card card-1">
+                        <div class="floating-card-icon">🔥</div>
+                        <div class="floating-card-text">Live Kitchen</div>
+                        <div class="floating-card-subtext">Watch our chefs</div>
+                    </div>
+                    <div class="floating-card card-2">
+                        <div class="floating-card-icon">⭐</div>
+                        <div class="floating-card-text">4.9 Rating</div>
+                        <div class="floating-card-subtext">2000+ reviews</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Featured Dishes Section -->
+    <section class="section featured" id="featured">
+        <div class="container">
+            <div class="section-header animate-on-scroll">
+                <span class="section-badge">Our Specialties</span>
+                <h2>Featured <span class="text-gradient">Signature Dishes</span></h2>
+                <p>Discover our chef's masterpieces, crafted with love and the finest ingredients from across India.</p>
+            </div>
+
+            <div class="dishes-grid">
+                <div class="dish-card animate-on-scroll animate-delay-1">
+                    <div class="dish-image">
+                        <img src="https://images.unsplash.com/photo-1603894584373-5ac82b2ae398?w=600&q=80"
+                            alt="Butter Chicken">
+                        <span class="dish-badge">Chef's Special</span>
+                        <button class="dish-favorite">🤍</button>
+                    </div>
+                    <div class="dish-content">
+                        <span class="dish-category">Main Course</span>
+                        <h3 class="dish-title">Royal Butter Chicken</h3>
+                        <p class="dish-description">Tender chicken in rich, creamy tomato gravy with aromatic spices and
+                            butter.</p>
+                        <div class="dish-footer">
+                            <span class="dish-price">₹549</span>
+                            <span class="dish-rating">
+                                <span>⭐</span> 4.9 (320)
+                            </span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="dish-card animate-on-scroll animate-delay-2">
+                    <div class="dish-image">
+                        <img src="https://images.unsplash.com/photo-1563379091339-03b21ab4a4f8?w=600&q=80"
+                            alt="Biryani">
+                        <span class="dish-badge">Bestseller</span>
+                        <button class="dish-favorite">🤍</button>
+                    </div>
+                    <div class="dish-content">
+                        <span class="dish-category">Main Course</span>
+                        <h3 class="dish-title">Hyderabadi Dum Biryani</h3>
+                        <p class="dish-description">Fragrant basmati rice layered with succulent meat, saffron, and
+                            signature spices.</p>
+                        <div class="dish-footer">
+                            <span class="dish-price">₹449</span>
+                            <span class="dish-rating">
+                                <span>⭐</span> 4.8 (450)
+                            </span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="dish-card animate-on-scroll animate-delay-3">
+                    <div class="dish-image">
+                        <img src="https://images.unsplash.com/photo-1631452180519-c014fe946bc7?w=600&q=80"
+                            alt="Paneer Tikka">
+                        <span class="dish-badge">Vegetarian</span>
+                        <button class="dish-favorite">🤍</button>
+                    </div>
+                    <div class="dish-content">
+                        <span class="dish-category">Starters</span>
+                        <h3 class="dish-title">Tandoori Paneer Tikka</h3>
+                        <p class="dish-description">Char-grilled cottage cheese marinated in yogurt and traditional
+                            spices.</p>
+                        <div class="dish-footer">
+                            <span class="dish-price">₹349</span>
+                            <span class="dish-rating">
+                                <span>⭐</span> 4.7 (280)
+                            </span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div style="text-align: center; margin-top: 50px;">
+                <a href="menu.html" class="btn btn-secondary animate-on-scroll">View Full Menu →</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="section about" id="about">
+        <div class="container">
+            <div class="about-content">
+                <div class="about-images animate-on-scroll">
+                    <div class="experience-badge">
+                        <span class="number">15+</span>
+                        <span class="text">Years</span>
+                    </div>
+                    <div class="about-image-main">
+                        <img src="https://images.unsplash.com/photo-1559339352-11d035aa65de?w=800&q=80"
+                            alt="Restaurant Ambiance">
+                    </div>
+                    <div class="about-image-secondary">
+                        <img src="https://images.unsplash.com/photo-1600565193348-f74bd3c7ccdf?w=400&q=80"
+                            alt="Chef Cooking">
+                    </div>
+                </div>
+
+                <div class="about-text">
+                    <span class="section-badge animate-on-scroll">Our Story</span>
+                    <h2 class="animate-on-scroll">A Legacy of <span class="text-gradient">Culinary Excellence</span>
+                    </h2>
+                    <p class="animate-on-scroll">
+                        Since 2009, Saffron & Spice has been a beacon of authentic Indian cuisine in the heart of the
+                        city.
+                        Our journey began with a simple dream – to share the rich tapestry of Indian flavors with the
+                        world.
+                    </p>
+                    <p class="animate-on-scroll">
+                        Every dish tells a story, passed down through generations, refined by our master chefs, and
+                        presented
+                        with modern elegance while honoring age-old traditions.
+                    </p>
+
+                    <div class="about-features animate-on-scroll">
+                        <div class="about-feature">
+                            <div class="about-feature-icon">🌿</div>
+                            <span class="about-feature-text">Fresh Ingredients</span>
+                        </div>
+                        <div class="about-feature">
+                            <div class="about-feature-icon">👨‍🍳</div>
+                            <span class="about-feature-text">Expert Chefs</span>
+                        </div>
+                        <div class="about-feature">
+                            <div class="about-feature-icon">🏆</div>
+                            <span class="about-feature-text">Award Winning</span>
+                        </div>
+                        <div class="about-feature">
+                            <div class="about-feature-icon">💯</div>
+                            <span class="about-feature-text">Quality First</span>
+                        </div>
+                    </div>
+
+                    <a href="about.html" class="btn btn-primary animate-on-scroll">Learn More About Us</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section class="section testimonials" id="testimonials">
+        <div class="container">
+            <div class="section-header animate-on-scroll">
+                <span class="section-badge">Testimonials</span>
+                <h2>What Our <span class="text-gradient">Guests Say</span></h2>
+                <p>Real experiences from our valued patrons who keep coming back for more.</p>
+            </div>
+
+            <div class="testimonials-slider">
+                <div class="testimonial-card">
+                    <span class="testimonial-quote">"</span>
+                    <p class="testimonial-text">
+                        An absolutely magical dining experience! The butter chicken was the best I've ever had.
+                        The ambiance, service, and food quality exceeded all my expectations.
+                    </p>
+                    <div class="testimonial-author">
+                        <div class="testimonial-avatar">
+                            <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=100&q=80"
+                                alt="Priya Sharma">
+                        </div>
+                        <div class="testimonial-info">
+                            <h4>Priya Sharma</h4>
+                            <p>Food Blogger</p>
+                        </div>
+                        <div class="testimonial-rating">⭐⭐⭐⭐⭐</div>
+                    </div>
+                </div>
+
+                <div class="testimonial-card">
+                    <span class="testimonial-quote">"</span>
+                    <p class="testimonial-text">
+                        Celebrated our anniversary here and it was perfect! The staff went above and beyond to make
+                        it special. The biryani was authentically delicious. Highly recommend!
+                    </p>
+                    <div class="testimonial-author">
+                        <div class="testimonial-avatar">
+                            <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=100&q=80"
+                                alt="Rahul Verma">
+                        </div>
+                        <div class="testimonial-info">
+                            <h4>Rahul Verma</h4>
+                            <p>Regular Customer</p>
+                        </div>
+                        <div class="testimonial-rating">⭐⭐⭐⭐⭐</div>
+                    </div>
+                </div>
+
+                <div class="testimonial-card">
+                    <span class="testimonial-quote">"</span>
+                    <p class="testimonial-text">
+                        As a vegetarian, I often struggle to find exciting options. But here, every vegetarian dish
+                        is a masterpiece! The paneer tikka is simply divine.
+                    </p>
+                    <div class="testimonial-author">
+                        <div class="testimonial-avatar">
+                            <img src="https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=100&q=80"
+                                alt="Anjali Patel">
+                        </div>
+                        <div class="testimonial-info">
+                            <h4>Anjali Patel</h4>
+                            <p>Nutritionist</p>
+                        </div>
+                        <div class="testimonial-rating">⭐⭐⭐⭐⭐</div>
+                    </div>
+                </div>
+
+                <div class="testimonial-card">
+                    <span class="testimonial-quote">"</span>
+                    <p class="testimonial-text">
+                        Being from Hyderabad, I'm very particular about biryani. This is the only place outside my
+                        hometown that serves authentic dum biryani. Absolutely outstanding!
+                    </p>
+                    <div class="testimonial-author">
+                        <div class="testimonial-avatar">
+                            <img src="https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=100&q=80"
+                                alt="Mohammed Ali">
+                        </div>
+                        <div class="testimonial-info">
+                            <h4>Mohammed Ali</h4>
+                            <p>Business Executive</p>
+                        </div>
+                        <div class="testimonial-rating">⭐⭐⭐⭐⭐</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Chefs Section -->
+    <section class="section chefs" id="chefs">
+        <div class="container">
+            <div class="section-header animate-on-scroll">
+                <span class="section-badge">Meet Our Team</span>
+                <h2>Our <span class="text-gradient">Master Chefs</span></h2>
+                <p>Culinary artists who bring decades of experience and passion to every dish.</p>
+            </div>
+
+            <div class="chefs-grid">
+                <div class="chef-card animate-on-scroll animate-delay-1">
+                    <div class="chef-image">
+                        <img src="https://images.unsplash.com/photo-1577219491135-ce391730fb2c?w=500&q=80"
+                            alt="Chef Rajan Khanna">
+                        <div class="chef-social">
+                            <a href="#">📘</a>
+                            <a href="#">📸</a>
+                            <a href="#">🐦</a>
+                        </div>
+                    </div>
+                    <div class="chef-content">
+                        <h3>Chef Rajan Khanna</h3>
+                        <p>Executive Head Chef</p>
+                    </div>
+                </div>
+
+                <div class="chef-card animate-on-scroll animate-delay-2">
+                    <div class="chef-image">
+                        <img src="https://images.unsplash.com/photo-1581299894007-aaa50297cf16?w=500&q=80"
+                            alt="Chef Meera Iyer">
+                        <div class="chef-social">
+                            <a href="#">📘</a>
+                            <a href="#">📸</a>
+                            <a href="#">🐦</a>
+                        </div>
+                    </div>
+                    <div class="chef-content">
+                        <h3>Chef Meera Iyer</h3>
+                        <p>Pastry & Desserts</p>
+                    </div>
+                </div>
+
+                <div class="chef-card animate-on-scroll animate-delay-3">
+                    <div class="chef-image">
+                        <img src="https://images.unsplash.com/photo-1566554273541-37a9ca77b91f?w=500&q=80"
+                            alt="Chef Vikram Singh">
+                        <div class="chef-social">
+                            <a href="#">📘</a>
+                            <a href="#">📸</a>
+                            <a href="#">🐦</a>
+                        </div>
+                    </div>
+                    <div class="chef-content">
+                        <h3>Chef Vikram Singh</h3>
+                        <p>Tandoor Specialist</p>
+                    </div>
+                </div>
+
+                <div class="chef-card animate-on-scroll animate-delay-4">
+                    <div class="chef-image">
+                        <img src="https://images.unsplash.com/photo-1595273670150-bd0c3c392e46?w=500&q=80"
+                            alt="Chef Anita Desai">
+                        <div class="chef-social">
+                            <a href="#">📘</a>
+                            <a href="#">📸</a>
+                            <a href="#">🐦</a>
+                        </div>
+                    </div>
+                    <div class="chef-content">
+                        <h3>Chef Anita Desai</h3>
+                        <p>Sous Chef</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Reservation CTA Section -->
+    <section class="section reservation" id="reservation">
+        <div class="container">
+            <div class="reservation-content">
+                <div class="reservation-form-wrapper animate-on-scroll">
+                    <span class="section-badge">Book Now</span>
+                    <h2>Make a <span class="text-gradient">Reservation</span></h2>
+                    <p style="margin-bottom: 30px;">For inquiries and reservations, please fill out the form below or
+                        call us directly.</p>
+
+                    <form class="reservation-form" id="quickReservationForm">
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="resName">Your Name</label>
+                                <input type="text" id="resName" placeholder="John Doe" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="resPhone">Phone Number</label>
+                                <input type="tel" id="resPhone" placeholder="+91 98765 43210" required>
+                            </div>
+                        </div>
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="resDate">Date</label>
+                                <input type="date" id="resDate" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="resTime">Time</label>
+                                <select id="resTime" required>
+                                    <option value="">Select Time</option>
+                                    <option value="12:00">12:00 PM</option>
+                                    <option value="13:00">1:00 PM</option>
+                                    <option value="14:00">2:00 PM</option>
+                                    <option value="19:00">7:00 PM</option>
+                                    <option value="20:00">8:00 PM</option>
+                                    <option value="21:00">9:00 PM</option>
+                                </select>
+                            </div>
+                        </div>
+                        <div class="form-group">
+                            <label for="resGuests">Number of Guests</label>
+                            <select id="resGuests" required>
+                                <option value="2">2 Guests</option>
+                                <option value="3">3 Guests</option>
+                                <option value="4">4 Guests</option>
+                                <option value="5">5 Guests</option>
+                                <option value="6">6 Guests</option>
+                                <option value="7+">7+ Guests</option>
+                            </select>
+                        </div>
+                        <button type="submit" class="btn btn-primary" style="width: 100%;">Reserve Now</button>
+                    </form>
+                </div>
+
+                <div class="reservation-image animate-on-scroll">
+                    <img src="https://images.unsplash.com/photo-1550966871-3ed3cdb5ed0c?w=800&q=80"
+                        alt="Restaurant Dining">
+                    <div class="reservation-info-card">
+                        <div class="info-item">
+                            <div class="info-item-icon">📞</div>
+                            <div class="info-item-text">+91 98765 43210</div>
+                        </div>
+                        <div class="info-item">
+                            <div class="info-item-icon">🕐</div>
+                            <div class="info-item-text">12PM - 11PM</div>
+                        </div>
+                        <div class="info-item">
+                            <div class="info-item-icon">📍</div>
+                            <div class="info-item-text">Mumbai, India</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer" id="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <h3>🍽️ Saffron & Spice</h3>
+                    <p>Experience the finest Indian cuisine crafted with passion and tradition. Every dish tells a story
+                        of our rich culinary heritage.</p>
+                    <div class="footer-newsletter">
+                        <input type="email" placeholder="Enter your email">
+                        <button class="btn btn-primary">Subscribe</button>
+                    </div>
+                </div>
+
+                <div class="footer-links">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="menu.html">Our Menu</a></li>
+                        <li><a href="booking.html">Reservations</a></li>
+                        <li><a href="gallery.html">Gallery</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-links">
+                    <h4>Opening Hours</h4>
+                    <ul>
+                        <li>Monday - Friday</li>
+                        <li>12:00 PM - 11:00 PM</li>
+                        <li>Saturday - Sunday</li>
+                        <li>11:00 AM - 11:30 PM</li>
+                        <li style="color: var(--primary);">Open All Days</li>
+                    </ul>
+                </div>
+
+                <div class="footer-links">
+                    <h4>Contact Us</h4>
+                    <ul>
+                        <li>📍 123 Spice Street</li>
+                        <li>Mumbai, MH 400001</li>
+                        <li>📞 +91 98765 43210</li>
+                        <li>✉️ hello@saffronspice.com</li>
+                    </ul>
+                    <div class="social-links">
+                        <a href="#" class="social-link">📘</a>
+                        <a href="#" class="social-link">📸</a>
+                        <a href="#" class="social-link">🐦</a>
+                        <a href="#" class="social-link">📺</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>© 2026 Saffron & Spice. All rights reserved.</p>
+                <p>Crafted with ❤️ in India</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scroll to Top Button -->
+    <button class="scroll-top" aria-label="Scroll to top">↑</button>
+
+    <!-- Main JavaScript -->
+    <script src="js/main.js"></script>
+
+    <!-- Quick Reservation Form Handler -->
+    <script>
+        document.getElementById('quickReservationForm')?.addEventListener('submit', function (e) {
+            e.preventDefault();
+            const name = document.getElementById('resName').value;
+            const phone = document.getElementById('resPhone').value;
+            const date = document.getElementById('resDate').value;
+            const time = document.getElementById('resTime').value;
+            const guests = document.getElementById('resGuests').value;
+
+            if (name && phone && date && time) {
+                showNotification('Reservation request received! We will confirm shortly.', 'success');
+                this.reset();
+            } else {
+                showNotification('Please fill in all fields.', 'error');
+            }
+        });
+
+        // Set min date for reservation
+        const resDateInput = document.getElementById('resDate');
+        if (resDateInput) {
+            const today = new Date();
+            const tomorrow = new Date(today);
+            tomorrow.setDate(tomorrow.getDate() + 1);
+            resDateInput.min = tomorrow.toISOString().split('T')[0];
+            resDateInput.value = tomorrow.toISOString().split('T')[0];
+        }
+    </script>
+</body>
+
+</html>
